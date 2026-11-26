@@ -1,5 +1,7 @@
 # Nuclear translocation image analysis
 
+Part of a bioscience PhD computing portfolio (biochemistry, molecular biology, cell biology).
+
 Quantifying PI3K inhibitor induced nuclear translocation of FKHR (FoxO1) from a 96 well microscopy screen, using a classical segmentation pipeline in Python.
 
 ![Dose response curves](results/figures/dose_response_fitted.png)
@@ -50,5 +52,11 @@ jupyter notebook nuclear_translocation_analysis.ipynb
 - `nuclear_translocation_analysis.ipynb`: the full analysis, with discussion and limitations
 - `results/well_summary.csv`: per well cell counts and translocation ratios
 - `results/figures/`: example images and fitted dose response curves
+
+## Related projects
+
+This is one part of a broader bioscience PhD computing portfolio. The other projects are in their own repositories:
+
+- [RNA-seq differential expression analysis — hypoxia and mTOR inhibition](https://github.com/FMontgomerie/rnaseq_hypoxia_mtor_portfolio)
 
 Freya Montgomerie
