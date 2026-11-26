@@ -4,6 +4,8 @@ Part of a bioscience PhD computing portfolio (biochemistry, molecular biology, c
 
 Quantifying PI3K inhibitor induced nuclear translocation of FKHR (FoxO1) from a 96 well microscopy screen, using a classical segmentation pipeline in Python.
 
+**[View the full notebook](https://github.com/FMontgomerie/Nuclear_translocation_image_analysis/blob/main/nuclear_translocation_analysis.ipynb)**
+
 ![Dose response curves](results/figures/dose_response_fitted.png)
 
 ## Question
